@@ -43,6 +43,7 @@ python3 -m vowifi generate \
 | `tests/router_mock.py` | Изолированная модель команд роутера, без изменения сети компьютера |
 | `tests/test_*.py` | Положительные сценарии, конфликты, отказы, границы вывода |
 | `scripts/check_publication.py` | Явный список публикуемых путей, проверка ссылок и типичных секретов |
+| `scripts/patch_roblox_tproxy.py` | Офлайн-подготовка узкой правки копирования маршрута Roblox в TProxy |
 | `scripts/build_release.py` | ZIP, TGZ и SHA256SUMS только из разрешённых исходников |
 | `.github/workflows/ci.yml` | Тесты, проверка публикации, сборка и релиз новой версии |
 
