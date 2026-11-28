@@ -1,0 +1,22 @@
+# Generated plans contain a user's WAN gateway and interface names.
+/plans/
+/state/
+/dist/
+/private/
+/reports/
+*.private
+__pycache__/
+*.py[cod]
+*.pcap
+*.pcapng
+*.log
+*.zip
+*.tgz
+*.tar.gz
+*.pem
+*.key
+adbkey*
+*running-config*
+*startup-config*
+*self-test*
+.DS_Store

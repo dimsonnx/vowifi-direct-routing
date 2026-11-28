@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-11-28",
+  "source": "Historical public DNS snapshot. Resolve again before installing; this is not an evergreen operator allowlist.",
+  "carriers": [
+    {"id": "megafon", "fqdn": "epdg.epc.mnc002.mcc250.pub.3gppnetwork.org", "ipv4": ["85.26.231.145", "31.173.34.209"]},
+    {"id": "t2", "fqdn": "epdg.epc.mnc020.mcc250.pub.3gppnetwork.org", "ipv4": ["176.59.63.78", "176.59.63.79", "176.59.159.190", "176.59.159.191"]},
+    {"id": "mts", "fqdn": "epdg.epc.mnc001.mcc250.pub.3gppnetwork.org", "ipv4": ["213.87.142.77"]},
+    {"id": "beeline", "fqdn": "epdg.epc.mnc099.mcc250.pub.3gppnetwork.org", "ipv4": ["85.249.16.248", "85.249.19.248"]}
+  ]
+}
